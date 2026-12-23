@@ -12,7 +12,7 @@ export const personalInfo = {
   resumePdfUrl: "./Mohan_Shankar_Resume.pdf",
   profileImage: "", // Set to a local asset path (e.g. "./profile.jpg") when a genuine photo is added
   availability: "Open to Work",
-  experienceYears: "3+",
+  experienceYears: "4+",
   currentCompany: "Satra Service and Solutions Pvt. Ltd.",
   specializations: [
     "Full Stack Web",
@@ -21,14 +21,14 @@ export const personalInfo = {
     "Embedded Systems",
   ],
   stats: [
-    { label: "Years Experience", value: "3+" },
+    { label: "Years Experience", value: "4+" },
     { label: "Projects", value: "7" },
     { label: "Roles", value: "3" },
   ],
 };
 
 export const professionalSummary =
-  "Full Stack Developer with 3+ years of experience building web applications, REST APIs, and computer vision pipelines using React.js, Node.js, Express.js, MongoDB, PostgreSQL, and Python. Experienced in government platforms, highway asset detection, vehicle tracking, and embedded prototypes.";
+  "Full Stack Developer with 4+ years of experience building web applications, REST APIs, and computer vision pipelines using React.js, Node.js, Express.js, MongoDB, PostgreSQL, and Python. Experienced in government platforms, highway asset detection, vehicle tracking, and embedded prototypes.";
 
 export const aboutContent = {
   paragraphs: [
