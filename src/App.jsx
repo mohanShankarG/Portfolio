@@ -26,15 +26,13 @@ export default function App() {
   }, [darkMode]);
 
   return (
-    <div className="min-h-screen bg-slate-950 text-slate-100 transition-colors duration-300">
-      {/* Navigation Bar */}
+    <div className="min-h-screen bg-slate-950 light:bg-slate-50 text-slate-100 light:text-slate-900 transition-colors duration-300 overflow-x-clip">
       <Navbar
         darkMode={darkMode}
         setDarkMode={setDarkMode}
         onOpenResume={() => setIsResumeOpen(true)}
       />
 
-      {/* Main Content Sections */}
       <main>
         <Hero onOpenResume={() => setIsResumeOpen(true)} />
         <About />
@@ -46,10 +44,8 @@ export default function App() {
         <Contact />
       </main>
 
-      {/* Footer */}
       <Footer />
 
-      {/* Resume Viewer & Download Modal */}
       <ResumeModal
         isOpen={isResumeOpen}
         onClose={() => setIsResumeOpen(false)}
@@ -57,4 +53,3 @@ export default function App() {
     </div>
   );
 }
-

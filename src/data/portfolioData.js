@@ -1,728 +1,784 @@
 export const personalInfo = {
   name: "Mohan Shankar G",
-  shortName: "Mohan Shankar",
-  title: "Full Stack Web Developer & AI Engineer",
-  tagline: "Building scalable enterprise web platforms, robust RESTful APIs, and high-performance computer vision & embedded pipelines.",
-  location: "Nidadavole, East Godavari District, Andhra Pradesh, India",
+  title: "Full Stack Developer | AI & Computer Vision Engineer",
+  intro:
+    "I build web applications and computer vision systems using React, Node.js, and Python. My experience includes government complaint management platforms, highway asset detection, vehicle tracking, and e-commerce applications.",
+  location: "Nidadavole, AP, India",
   phone: "+91 8985338792",
+  whatsapp: "918985338792",
   email: "mohan.shankar62892@gmail.com",
   linkedin: "https://linkedin.com/in/mohan-shankar-1598432b7",
   github: "https://github.com/mohanShankarG",
   resumePdfUrl: "./Mohan_Shankar_Resume.pdf",
-  availability: "Available for Full-time Roles & High-Impact Opportunities",
-  targetRoles: [
-    "Full Stack Developer",
-    "React.js Developer",
-    "Node.js Backend Developer",
-    "AI / Computer Vision Engineer",
-    "Embedded / IoT Solutions Engineer"
+  profileImage: "", // Set to a local asset path (e.g. "./profile.jpg") when a genuine photo is added
+  availability: "Open to Work",
+  experienceYears: "3+",
+  currentCompany: "Satra Service and Solutions Pvt. Ltd.",
+  specializations: [
+    "Full Stack Web",
+    "Computer Vision",
+    "Backend APIs",
+    "Embedded Systems",
   ],
   stats: [
-    { label: "Years of Experience", value: "3+", icon: "Clock" },
-    { label: "Production Projects", value: "5+", icon: "FolderGit2" },
-    { label: "Tech Stack Tools", value: "25+", icon: "Cpu" },
-    { label: "Government Modules Built", value: "6+", icon: "ShieldCheck" }
-  ]
+    { label: "Years Experience", value: "3+" },
+    { label: "Projects", value: "7" },
+    { label: "Roles", value: "3" },
+  ],
 };
 
-export const professionalSummary = `
-Full Stack Developer with 3+ years of experience in developing scalable web applications, AI-powered computer vision systems, and embedded solutions. Proficient in React.js, Node.js, Express.js, MongoDB, PostgreSQL, Python, and RESTful APIs. Experienced in government, enterprise, and AI-based projects with strong problem-solving and collaboration skills.
-`;
+export const professionalSummary =
+  "Full Stack Developer with 3+ years of experience building web applications, REST APIs, and computer vision pipelines using React.js, Node.js, Express.js, MongoDB, PostgreSQL, and Python. Experienced in government platforms, highway asset detection, vehicle tracking, and embedded prototypes.";
+
+export const aboutContent = {
+  paragraphs: [
+    "My career began in embedded systems and robotics, where I worked on assistive technologies and sensor-based applications. I later moved into full-stack development and SAP integration.",
+    "Today, I work on government applications, computer vision, and highway infrastructure projects, combining web development with AI-powered automation.",
+  ],
+  specializations: [
+    {
+      icon: "Code2",
+      title: "Full Stack Development",
+      desc: "Building responsive interfaces and REST APIs with React.js, Node.js, and Express.js.",
+    },
+    {
+      icon: "Eye",
+      title: "AI & Computer Vision",
+      desc: "Developing object detection and tracking pipelines with Python, YOLO, and OpenCV.",
+    },
+    {
+      icon: "Zap",
+      title: "Backend & Automation",
+      desc: "Implementing role-based access, Redis queues, and scheduled Cron jobs.",
+    },
+    {
+      icon: "Cpu",
+      title: "Embedded Systems & IoT",
+      desc: "Prototyping sensor-driven assistive devices with Raspberry Pi and Embedded C.",
+    },
+  ],
+};
 
 export const skillsData = {
   frontend: {
-    title: "Frontend Engineering",
+    title: "Frontend",
     icon: "Layout",
-    description: "Modern, responsive, user-centric web applications and audit dashboards.",
     skills: [
-      { name: "React.js", level: "Expert", tags: ["Hooks", "Router", "State", "Context"] },
-      { name: "Angular.js", level: "Intermediate", tags: ["Components", "Directives", "SPAs"] },
-      { name: "JavaScript (ES6+)", level: "Expert", tags: ["Async/Await", "DOM", "Modular"] },
-      { name: "Material UI & Tailwind CSS", level: "Advanced", tags: ["Theming", "Responsive", "Glassmorphism"] },
-      { name: "Vite & Build Tools", level: "Advanced", tags: ["Bundling", "HMR", "Performance"] },
-      { name: "Axios & REST Integration", level: "Expert", tags: ["Interceptors", "Error Handling", "JWT"] },
-      { name: "HTML5 & CSS3 / Flex / Grid", level: "Expert", tags: ["Semantic", "Cross-browser", "Accessible"] }
-    ]
+      "React.js",
+      "JavaScript",
+      "AngularJS",
+      "HTML5",
+      "CSS3",
+      "Tailwind CSS",
+      "Material UI",
+    ],
   },
   backend: {
-    title: "Backend & Systems",
+    title: "Backend",
     icon: "Server",
-    description: "High-throughput APIs, microservices, secure authentication, and scheduled workers.",
     skills: [
-      { name: "Node.js", level: "Expert", tags: ["Event Loop", "Streams", "Modules"] },
-      { name: "Express.js", level: "Expert", tags: ["Middleware", "Routing", "Error Handling"] },
-      { name: "RESTful API Architecture", level: "Expert", tags: ["API Design", "Versioning", "Clean Arch"] },
-      { name: "JWT & RBAC Security", level: "Advanced", tags: ["Role Hierarchy", "Tokens", "Auth Guards"] },
-      { name: "Cron Jobs & Schedulers", level: "Advanced", tags: ["Daily Archival", "Rankings", "Workers"] },
-      { name: "Serverless Functions", level: "Advanced", tags: ["Event-Driven", "Cloud Functions"] },
-      { name: "SAP ABAP & Enterprise Integration", level: "Advanced", tags: ["RFCs", "User Exits", "CPI", "OAuth 2.0"] }
-    ]
+      "Node.js",
+      "Express.js",
+      "REST APIs",
+      "JWT",
+      "RBAC",
+      "Cron Jobs",
+      "SAP ABAP",
+    ],
   },
   databases: {
-    title: "Databases & Enterprise Data",
+    title: "Databases",
     icon: "Database",
-    description: "Relational, document, in-memory ERP, and caching layers optimized for high velocity.",
     skills: [
-      { name: "PostgreSQL", level: "Advanced", tags: ["Relational", "Indexing", "Complex Queries"] },
-      { name: "MongoDB & MongoDB Atlas", level: "Expert", tags: ["Cloud Clusters", "Aggregation", "Schema Design", "Mongoose"] },
-      { name: "Prisma ORM", level: "Advanced", tags: ["Type-Safe Queries", "Migrations"] },
-      { name: "Redis", level: "Advanced", tags: ["Queue Management", "Caching", "Pub/Sub"] },
-      { name: "MySQL", level: "Intermediate", tags: ["Joins", "Transactions", "Relational"] }
-    ]
+      "MongoDB",
+      "PostgreSQL",
+      "MySQL",
+      "Redis",
+      "Prisma",
+      "Mongoose",
+    ],
   },
   aiAndVision: {
     title: "AI & Computer Vision",
     icon: "Eye",
-    description: "Deep learning models, real-time object tracking, and large-scale video analytics.",
     skills: [
-      { name: "Python", level: "Advanced", tags: ["Data Pipelines", "Automation", "Scripting"] },
-      { name: "PyTorch", level: "Advanced", tags: ["Deep Learning", "Tensor Ops", "Model Eval"] },
-      { name: "YOLO (YOLOv8 & YOLOv11)", level: "Expert", tags: ["Asset Detection", "Object Detection", "Inference"] },
-      { name: "OpenCV", level: "Advanced", tags: ["Video Processing", "Frame Extraction", "Filters"] },
-      { name: "BoT-SORT & ByteTrack", level: "Advanced", tags: ["Multi-Object Tracking", "Trajectory"] },
-      { name: "Label Studio & LabelImg", level: "Expert", tags: ["Dataset Annotation", "Curation"] }
-    ]
+      "Python",
+      "PyTorch",
+      "YOLO",
+      "OpenCV",
+      "BoT-SORT",
+      "ByteTrack",
+      "Label Studio",
+      "LabelImg",
+    ],
   },
-  devopsAndTools: {
-    title: "Cloud, DevOps & Tools",
+  cloudAndTools: {
+    title: "Cloud & Tools",
     icon: "Wrench",
-    description: "Modern containerization, cloud deployment, asset optimization, and version control.",
     skills: [
-      { name: "VS Code & Postman", level: "Expert", tags: ["IDE", "API Testing", "Environments", "Debugging"] },
-      { name: "Git & GitHub", level: "Expert", tags: ["Branching", "Code Reviews", "CI/CD"] },
-      { name: "Vercel & Render", level: "Advanced", tags: ["Automated Deployments", "Serverless"] },
-      { name: "Cloudinary / Multer / Sharp", level: "Advanced", tags: ["Media Pipelines", "Compression"] },
-      { name: "Docker", level: "Intermediate", tags: ["Containers", "Images", "Composes"] }
-    ]
+      "Git",
+      "GitHub",
+      "Docker",
+      "Postman",
+      "Vercel",
+      "Render",
+      "Cloudinary",
+    ],
   },
   embedded: {
-    title: "Embedded, Robotics & Healthcare IoT",
+    title: "Embedded & IoT",
     icon: "Cpu",
-    description: "Raspberry Pi 4/5, ROS, Cloud WhatsApp/Telegram emergency bots, medical vitals sensors, and autonomous robotics.",
     skills: [
-      { name: "Raspberry Pi 4 & Pi 5", level: "Expert", tags: ["Linux SBC", "ROS", "GPIO", "Edge AI", "Python Core"] },
-      { name: "Cloud Emergency Alerting Bots", level: "Expert", tags: ["WhatsApp Bot", "Telegram Bot API", "Ambulance Routing", "Police Traffic Clearance"] },
-      { name: "Medical & Environmental Sensors", level: "Advanced", tags: ["Pulse Oximeter (MAX30102)", "DHT22 (Temp & Humidity)", "IMU (MPU6050)", "IR", "Ultrasonic"] },
-      { name: "LiDAR SLAM & Path Planning", level: "Advanced", tags: ["Room Mapping", "Obstacle Avoidance", "Track Navigation", "DC Geared Motors"] },
-      { name: "AI Vision & Pose Tracking", level: "Advanced", tags: ["YOLOv8", "Skeleton Tracking", "Fall Detection", "Face Recognition"] },
-      { name: "Speech & IoT Protocols", level: "Advanced", tags: ["Text-to-Speech (TTS)", "MQTT", "HTML/CSS/JS Telemetry", "Embedded C"] }
-    ]
-  }
+      "Raspberry Pi",
+      "Embedded C",
+      "ROS",
+      "MQTT",
+      "LiDAR",
+      "Sensors",
+      "GPIO",
+    ],
+  },
 };
-
-export const softSkills = [
-  "Team Collaboration",
-  "Communication",
-  "Leadership",
-  "Time Management",
-  "Working Under Pressure",
-  "Quick Learning",
-  "Problem Solving",
-  "System Architecture"
-];
-
-export const personalInterests = [
-  "Development & Coding",
-  "Learning New Technologies",
-  "Artificial Intelligence",
-  "Computer Vision",
-  "Robotics & IoT",
-  "Movies",
-  "Basketball",
-  "Cricket",
-  "Hockey",
-  "Chess"
-];
 
 export const experienceData = [
   {
     role: "Full Stack Developer",
     company: "Satra Service and Solutions Pvt. Ltd.",
     location: "Ahmedabad, Gujarat / Remote",
-    period: "Dec 2024 -- Present",
+    period: "Dec 2024 – Present",
     type: "Full-Time",
     highlights: [
-      "Working on the GujMarg Project, a Gujarat Government initiative for road safety and complaint management.",
-      "Developed complaint management modules, automated officer assignment, and hierarchical escalation tracking up to the CMO (Chief Minister's Office).",
-      "Contributed to both backend development using Node.js and Express.js and frontend development using React.js.",
-      "Worked on the Road Furniture Asset Detection System using YOLOv11 deep learning models to identify, catalog, and locate highway safety assets (guard rails, signage, kilometer stones).",
-      "Engineered asynchronous batch inference pipelines using Redis task queues, chainage-based spatial deduplication, and PostgreSQL/Prisma ORM.",
-      "Worked on AI/ML-based Vehicle Detection systems using the BoT-SORT algorithm for object tracking.",
-      "Performed data annotation using LabelImg and Label Studio for deep learning models.",
-      "Built vehicle detection and tracking pipelines using Python and computer vision techniques.",
-      "Contributed to traffic analysis systems for identifying high-density roads across India.",
-      "Maintained codebase and collaborative version control using GitHub."
+      "Built complaint management and audit dashboard modules for the GujMarg road safety portal using React.js, Node.js, and Express.js.",
+      "Implemented jurisdiction-based officer assignment, escalation tracking up to the CMO, and role-based access control.",
+      "Integrated YOLOv11 road asset detection into Redis batch queues with chainage-based deduplication and PostgreSQL/Prisma storage.",
+      "Developed Python, OpenCV, and BoT-SORT vehicle tracking pipelines alongside scheduled Cron jobs for rankings and record archival.",
     ],
-    tech: ["React.js", "Node.js", "Express.js", "PostgreSQL", "Python", "YOLOv11", "BoT-SORT", "Redis", "Cron Jobs", "RBAC"]
+    tech: ["React.js", "Node.js", "Express.js", "PostgreSQL", "Python", "YOLO", "BoT-SORT", "Redis"],
   },
   {
     role: "Full Stack & SAP ABAP Integration Developer",
     company: "Synozon Technology",
     location: "India",
-    period: "Aug 2023 -- Oct 2024",
+    period: "Aug 2023 – Oct 2024",
     type: "Internship",
     highlights: [
-      "Engineered an enterprise-grade full-stack CRM engine using React.js, Node.js, Express.js, and JavaScript for customer interaction tracking and real-time backend synchronization.",
-      "Built high-throughput REST APIs and an SAP ABAP Integration layer linking front-end CRM workflows with enterprise backend services.",
-      "Exposed legacy ABAP database tables into secure REST/SOAP web services using middleware, reducing end-to-end data latency from hours to real-time.",
-      "Developed custom ABAP Remote Function Calls (RFCs) and User Exits/BAdIs for transaction processing.",
-      "Managed multi-tier data persistence and visual query profiling across MongoDB Atlas and MongoDB Compass, automating business partner data flows and reducing manual data-entry errors by 40%.",
-      "Created comprehensive Postman API test collections and OAuth 2.0 security workflows for robust, end-to-end delivery."
+      "Developed CRM modules using React.js, JavaScript, Node.js, and Express.js for customer and order tracking.",
+      "Built REST APIs supporting account workflows, authentication, and backend data synchronization.",
+      "Integrated SAP ABAP services and middleware to synchronize customer records and business transactions.",
+      "Managed MongoDB data operations and validated API endpoints using Postman test collections.",
     ],
-    tech: ["Node.js", "React.js", "Express.js", "JavaScript", "Postman", "REST APIs", "MongoDB Atlas", "MongoDB Compass", "SAP ABAP Integration", "OAuth 2.0"]
+    tech: ["React.js", "Node.js", "Express.js", "JavaScript", "MongoDB", "SAP ABAP", "REST APIs", "Postman"],
   },
   {
     role: "Embedded Developer / Jr. Software Engineer",
     company: "Pantech Solutions R&D",
     location: "India",
-    period: "Dec 2021 -- Mar 2023",
+    period: "Dec 2021 – Mar 2023",
     type: "Full-Time",
     highlights: [
-      "Worked on Electric Vehicle (EV) prototype design integrating embedded systems, AI, and battery telemetry.",
-      "Developed assistive robotics projects including the Blind Man Wheelchair (Raspberry Pi 5 with obstacle detection & autonomous stopping) and Auto Robo Assistant for Elderly Care (Raspberry Pi 4, ROS, WhatsApp Bot, LiDAR SLAM, MAX30102 SpO2/Pulse, DHT22, and YOLOv8 skeleton/fall detection).",
-      "Engineered cloud emergency notification bots (Telegram Bot & WhatsApp Bot) powered by Raspberry Pi 5 & 4 to automatically dispatch real-time SOS alerts to Ambulance (EMS), nearby Hospitals, family members, and police stations for traffic clearance.",
-      "Collaborated on hardware integration, sensor systems (ultrasonic, IR, LiDAR, IMU MPU6050, pulse oximeter), motor drivers, Embedded C, Python, and automated safety mechanisms."
+      "Developed embedded prototypes and assistive robotics projects using Embedded C, C/C++, Python, and Arduino.",
+      "Integrated ultrasonic, IR, LiDAR, IMU, and environmental sensors with motor drivers on Raspberry Pi.",
+      "Built prototype software for a smart assistive wheelchair, an elderly care robot, and an EV prototype.",
+      "Implemented messaging bot webhook notifications as prototype emergency alert workflows.",
     ],
-    tech: ["Raspberry Pi 4", "Raspberry Pi 5", "ROS", "WhatsApp Bot", "Telegram Bot API", "YOLOv8", "OpenCV", "PyTorch", "LiDAR", "MAX30102", "DHT22", "MPU6050", "MQTT", "Python", "Sensors", "Robotics"]
-  }
+    tech: ["Raspberry Pi", "Embedded C", "Python", "Arduino", "Sensors", "Robotics", "ROS", "MQTT"],
+  },
 ];
 
 export const projectsData = [
   {
     id: "gujmarg",
-    title: "GujMarg -- Road Safety & Complaint Portal",
-    subtitle: "Gujarat Government Initiative for Road Safety & Complaint Management",
+    title: "GujMarg – Road Safety Portal",
+    subtitle: "Gujarat Government Complaint Management",
     category: "Full Stack Web",
-    badge: "Government Enterprise",
-    period: "2024 -- Present",
-    client: "Gujarat Government / Satra Solutions",
+    badge: "Government Project",
+    period: "2024 – Present",
+    client: "Gujarat Government / Satra Service and Solutions",
     description:
-      "A high-impact citizen complaint management and road safety platform handling civic issues across Gujarat. Features automated officer assignment, hierarchical escalation tracking directly up to the CMO (Chief Minister's Office), Web Audit, and Citizen Audit modules.",
-    features: [
-      "Automated officer assignment driven by jurisdictional boundaries & category taxonomy",
-      "Hierarchical escalation tracking up to the CMO (Chief Minister's Office)",
-      "Role-Based Access Control (RBAC) with granular admin, supervisor, and field-officer scopes",
-      "High-throughput server-side pagination, multi-column sorting, and dynamic status filters",
-      "Web Audit and Citizen Audit views for real-time monitoring and reporting",
-      "Nightly scheduled Cron jobs calculating officer performance ranking indices and automated record archival"
+      "A government road safety platform that allows citizens to report road issues, assigns complaints to responsible officers, and tracks resolution through hierarchical escalation and audit workflows.",
+    highlights: [
+      "Automated officer assignment based on jurisdiction and issue category",
+      "Hierarchical SLA escalation tracking up to the Chief Minister's Office (CMO)",
+      "Web Audit, Citizen Audit, and scheduled Cron jobs for rankings and archival",
     ],
-    architecture: {
-      client: "React.js, Material UI, Vite, Axios",
-      server: "Node.js, Express.js, Cron Worker Schedulers",
-      database: "PostgreSQL & MongoDB",
-      security: "JWT Tokens, Role-Based Route Guards, Sanitization"
+    tech: ["React.js", "Node.js", "Express.js", "PostgreSQL", "RBAC", "Cron Jobs"],
+    modal: {
+      overview:
+        "A citizen-facing road safety and complaint management portal built for Gujarat Government civic operations with end-to-end complaint lifecycle tracking.",
+      problem:
+        "Road damage complaints needed consistent routing to the right field officers, transparent status tracking, and structured escalation when unresolved.",
+      contribution: [
+        "Developed React.js dashboard interfaces and Web Audit / Citizen Audit modules.",
+        "Built Node.js and Express.js REST APIs with server-side pagination, sorting, and filtering.",
+        "Implemented automated officer assignment, RBAC route guards, and hierarchical escalation logic.",
+        "Set up scheduled Cron jobs for daily officer ranking updates and automated record archival.",
+      ],
+      features: [
+        "Citizen complaint submission with location coordinates and media attachments",
+        "Automated jurisdiction and category-based officer assignment",
+        "Multi-level escalation workflow up to the CMO",
+        "Role-based access control for admin, supervisor, and field-officer roles",
+        "Server-side pagination, multi-column sorting, and status filters",
+        "Scheduled Cron jobs for officer rankings and archival",
+      ],
+      architecture: {
+        Frontend: "React.js, Material UI, Vite, Axios",
+        Backend: "Node.js, Express.js, Cron Jobs",
+        Database: "PostgreSQL, MongoDB",
+        Security: "JWT, RBAC, Input Validation",
+      },
+      challenges: [
+        "Coordinating hierarchical escalation rules across multiple officer roles without duplicate assignments.",
+        "Keeping complaint listing tables responsive with server-side filtering and pagination.",
+      ],
+      results: [
+        "Unified complaint intake, officer resolution tracking, and audit reporting in one portal.",
+        "Automated recurring ranking calculations and closed-record archival through scheduled jobs.",
+      ],
+      fullTech: ["React.js", "Material UI", "Node.js", "Express.js", "PostgreSQL", "MongoDB", "JWT", "RBAC", "Cron Jobs"],
     },
-    tech: ["React.js", "Node.js", "Express.js", "PostgreSQL", "Cron Jobs", "RBAC", "Material UI"],
-    metrics: [
-      { label: "Escalation", val: "Up to CMO" },
-      { label: "Complaint Routing", val: "100% Automated" },
-      { label: "Audits", val: "Citizen & Web" }
-    ],
-    color: "from-blue-600 to-cyan-600"
   },
   {
-    id: "road-furniture",
-    title: "Road Furniture Asset Detection System",
-    subtitle: "AI-Powered Highway Infrastructure Inventory & Inspection",
+    id: "road-asset-detection",
+    title: "Road Asset Detection System",
+    subtitle: "Highway Survey Computer Vision Pipeline",
     category: "AI & Computer Vision",
-    badge: "Computer Vision & AI",
-    period: "2025 -- Present",
-    client: "Highway & Infrastructure Survey",
+    badge: "Computer Vision",
+    period: "2025 – Present",
+    client: "Satra Service and Solutions",
     description:
-      "Large-scale intelligent road-survey image and video detection system leveraging YOLOv11 deep learning models to identify, catalog, and locate highway safety assets (guard rails, signage, kilometer stones, road furniture).",
-    features: [
-      "AI-based road asset detection and classification using YOLOv11",
-      "Batch inference pipeline handling high-resolution survey video feeds and dashcam imagery",
-      "Asynchronous job queue processing powered by Redis and background worker threads",
-      "Chainage-based spatial deduplication algorithm to prevent redundant asset tallies across consecutive video frames",
-      "Automated inspection report generation with georeferenced bounding boxes and confidence metrics",
-      "Backend services built using Node.js, Express.js, PostgreSQL, and Prisma ORM"
+      "A computer vision system that identifies road signs, kilometre stones, and other highway assets from survey images and videos using YOLO and automated batch processing.",
+    highlights: [
+      "YOLOv11 detection for guard rails, signage, and kilometre stones",
+      "Asynchronous batch inference managed with Redis task queues",
+      "Chainage-based deduplication to prevent repeat counts across frames",
     ],
-    architecture: {
-      model: "YOLOv11 custom-trained on road furniture asset classes",
-      backend: "Python, Node.js, Express.js, Prisma ORM",
-      queue: "Redis Task Queue with concurrent workers",
-      database: "PostgreSQL with spatial chainage mapping"
+    tech: ["Python", "YOLO", "OpenCV", "Redis", "PostgreSQL", "Prisma"],
+    modal: {
+      overview:
+        "An automated highway inspection pipeline that processes survey images and video feeds to detect, classify, and catalog roadside safety assets.",
+      problem:
+        "Manually reviewing highway survey footage to inventory signs, guard rails, and kilometre stones is slow and prone to duplicate counting across overlapping video frames.",
+      contribution: [
+        "Integrated custom YOLOv11 inference into automated batch-processing pipelines.",
+        "Implemented Redis-backed worker queues to handle survey frame batches asynchronously.",
+        "Built chainage-based deduplication logic to merge repeated detections across consecutive frames.",
+        "Connected detection outputs to PostgreSQL using Prisma ORM for reporting.",
+      ],
+      features: [
+        "YOLOv11 asset detection for signage, guard rails, and kilometre stones",
+        "Batch inference pipeline for survey video feeds and dashcam images",
+        "Asynchronous job queue processing with Redis workers",
+        "Chainage-based spatial deduplication across consecutive frames",
+        "Structured inspection outputs with bounding boxes and confidence scores",
+      ],
+      architecture: {
+        Model: "YOLOv11 (custom road asset classes)",
+        Processing: "Python, OpenCV, Batch Inference",
+        Queue: "Redis Task Queue & Worker Processes",
+        Backend: "Node.js, Express.js, Prisma, PostgreSQL",
+      },
+      challenges: [
+        "Preventing identical roadside assets from being counted repeatedly across consecutive video frames.",
+        "Avoiding processing bottlenecks during large video survey batches using queue workers.",
+      ],
+      results: [
+        "Streamlined road furniture cataloging from raw video surveys into structured database records.",
+      ],
+      fullTech: ["Python", "YOLOv11", "PyTorch", "OpenCV", "Redis", "Node.js", "Express.js", "PostgreSQL", "Prisma"],
     },
-    tech: ["Python", "YOLOv11", "PostgreSQL", "Prisma ORM", "Redis", "OpenCV", "Batch Processing"],
-    metrics: [
-      { label: "Inference Engine", val: "YOLOv11" },
-      { label: "Queue System", val: "Redis Workers" },
-      { label: "Deduplication", val: "Chainage-Based" }
-    ],
-    color: "from-emerald-600 to-teal-600"
   },
   {
     id: "nirupaa",
-    title: "Nirupaa -- Fashion E-Commerce Platform",
-    subtitle: "Self-Developed Full-Stack Retail Platform for Men's & Women's Clothing",
+    title: "Nirupaa – Fashion E-Commerce",
+    subtitle: "Full-Stack Retail Web Application",
     category: "Full Stack Web",
-    badge: "Own Project • Self-Developed",
-    period: "2024 -- Present",
-    client: "Own Project (Self-Developed)",
+    badge: "Personal Project",
+    period: "2024 – Present",
+    client: "Personal Project",
     description:
-      "A scalable fashion e-commerce platform for men's and women's clothing. It is my own personal project, developed independently end-to-end by myself. Offers seamless catalog browsing, dynamic price filtering, cart state management, secure checkout flows, and a dedicated admin portal for product and order lifecycle management.",
-    features: [
-      "Own Project / Self-Developed: It's my own personal project, independently conceptualized, architected, and developing the platform myself end-to-end.",
-      "Modern responsive React storefront with product browsing, filtering, cart, and checkout",
-      "Implemented secure JWT-based authentication and admin dashboard",
-      "Backend Skills: Node.js, Express.js, REST APIs, JWT Authentication, and RBAC",
-      "Automated media optimization pipeline using Multer, Sharp (dynamic image resizing), and Cloudinary CDN storage",
-      "Production deployment architecture running frontend and backend on Vercel"
+      "A full-stack fashion e-commerce application featuring product browsing, search, filtering, shopping cart, checkout, user authentication, and an admin dashboard for managing products, images, and orders.",
+    highlights: [
+      "Responsive React storefront with category, size, and price filtering",
+      "JWT authentication, RBAC, cart state, and order checkout flows",
+      "Image optimization pipeline using Multer, Sharp, and Cloudinary",
     ],
-    architecture: {
-      ownership: "Own Project (Self-Developed Independently)",
-      frontend: "React.js, Tailwind CSS, Responsive Cart State, Admin Dashboard",
-      backend: "Node.js, Express.js, REST APIs, JWT Authentication, RBAC",
-      security: "JWT Authentication, Role-Based Access Control (RBAC)",
-      database: "MongoDB Atlas",
-      media: "Multer, Sharp compression, Cloudinary Storage CDN",
-      deploy: "Vercel"
+    tech: ["React.js", "Node.js", "Express.js", "MongoDB", "JWT", "Cloudinary"],
+    modal: {
+      overview:
+        "A full-stack clothing store built with React.js, Node.js, Express.js, and MongoDB covering storefront shopping, authentication, media handling, and admin management.",
+      contribution: [
+        "Designed and built the React storefront, filtering, cart, checkout, and admin dashboard.",
+        "Created REST APIs for products, users, authentication, and order workflows.",
+        "Implemented JWT authentication and role-based access control for admin routes.",
+        "Added image processing with Multer, Sharp, and Cloudinary storage.",
+      ],
+      features: [
+        "Product catalog with dynamic search, category, and price filtering",
+        "Shopping cart and checkout order flow",
+        "JWT-based authentication and role-based admin access",
+        "Admin dashboard for managing products, inventory, and orders",
+        "Automated image resizing and compression via Sharp and Multer",
+        "Cloudinary media storage and Vercel/Render deployment",
+      ],
+      architecture: {
+        Frontend: "React.js, Tailwind CSS",
+        Backend: "Node.js, Express.js, REST APIs",
+        Database: "MongoDB, Mongoose",
+        Media: "Multer, Sharp, Cloudinary",
+        Deployment: "Vercel, Render",
+      },
+      challenges: [
+        "Optimizing uploaded product images for fast storefront loading without manual resizing.",
+        "Maintaining clean separation between customer storefront routes and admin controls.",
+      ],
+      fullTech: ["React.js", "Tailwind CSS", "Node.js", "Express.js", "REST APIs", "JWT", "RBAC", "MongoDB", "Mongoose", "Cloudinary", "Multer", "Sharp", "Vercel", "Render"],
     },
-    tech: ["React.js", "Node.js", "Express.js", "REST APIs", "JWT", "RBAC", "MongoDB Atlas", "Cloudinary", "Multer", "Sharp", "Vercel"],
-    metrics: [
-      { label: "Project Ownership", val: "Own Project (Self-Developed)" },
-      { label: "Auth & Security", val: "JWT & RBAC" },
-      { label: "Deployment", val: "Vercel" }
-    ],
-    color: "from-purple-600 to-pink-600"
   },
   {
-    id: "vehicle-ai",
-    title: "Vehicle Detection using AI & ML",
-    subtitle: "Real-Time Traffic Surveillance & Trajectory Analytics",
+    id: "vehicle-detection",
+    title: "Vehicle Detection & Tracking",
+    subtitle: "Traffic Video Analytics Pipeline",
     category: "AI & Computer Vision",
-    badge: "Deep Learning",
-    period: "2024 -- Present",
-    client: "Traffic Analytics / Large-Scale Survey",
+    badge: "Computer Vision",
+    period: "2024 – Present",
+    client: "Satra Service and Solutions",
     description:
-      "High-accuracy computer vision pipeline designed for automated vehicle identification and continuous trajectory tracking across highway camera streams, contributing to traffic analysis for identifying high-density roads across India.",
-    features: [
-      "Developed an AI-based vehicle detection and tracking system using the BoT-SORT algorithm",
-      "Performed data annotation using LabelImg and Label Studio",
-      "Built object detection and tracking pipelines using Python and OpenCV",
-      "Implemented traffic analysis for identifying high-density roads across India",
-      "Designed the system to support large-scale traffic survey applications"
+      "A computer vision application that detects and tracks vehicles across traffic videos using YOLO, OpenCV, and BoT-SORT, supported by annotated datasets for traffic density analysis.",
+    highlights: [
+      "Multi-object vehicle detection and tracking with YOLO and BoT-SORT",
+      "Frame preprocessing and video analytics built in Python and OpenCV",
+      "Dataset preparation and annotation using LabelImg and Label Studio",
     ],
-    architecture: {
-      detection: "Python, PyTorch & YOLO",
-      tracking: "BoT-SORT multi-object tracking algorithm",
-      processing: "OpenCV frame manipulation pipeline",
-      annotation: "Label Studio & LabelImg"
+    tech: ["Python", "PyTorch", "YOLO", "OpenCV", "BoT-SORT", "Label Studio"],
+    modal: {
+      overview:
+        "A video-processing pipeline for detecting vehicle classes and tracking trajectories across highway traffic footage.",
+      problem:
+        "Analyzing traffic volume and congestion from raw highway video requires persistent vehicle tracking rather than single-frame detection alone.",
+      contribution: [
+        "Built vehicle detection and multi-object tracking scripts in Python and OpenCV.",
+        "Configured BoT-SORT to maintain vehicle IDs across consecutive video frames.",
+        "Annotated and curated training datasets using LabelImg and Label Studio.",
+      ],
+      features: [
+        "YOLO-based vehicle detection across multiple vehicle classes",
+        "Continuous trajectory tracking using BoT-SORT",
+        "OpenCV preprocessing for video frame streams",
+        "Dataset annotation workflow with Label Studio and LabelImg",
+        "Traffic volume output to support corridor density analysis",
+      ],
+      architecture: {
+        Detection: "Python, PyTorch, YOLO",
+        Tracking: "BoT-SORT",
+        Video: "OpenCV",
+        Annotation: "Label Studio, LabelImg",
+      },
+      challenges: [
+        "Maintaining consistent tracking IDs during partial occlusions and varying vehicle speeds.",
+      ],
+      fullTech: ["Python", "PyTorch", "YOLO", "BoT-SORT", "OpenCV", "Label Studio", "LabelImg"],
     },
-    tech: ["Python", "PyTorch", "YOLO", "BoT-SORT", "OpenCV", "Label Studio", "LabelImg"],
-    metrics: [
-      { label: "Tracker", val: "BoT-SORT" },
-      { label: "Traffic Scope", val: "Pan-India Survey" },
-      { label: "Annotation", val: "Label Studio" }
-    ],
-    color: "from-amber-600 to-orange-600"
   },
   {
-    id: "crm-system",
-    title: "CRM -- Customer Relationship Management",
-    subtitle: "Full-Stack CRM (React.js, Node.js, Express.js) & SAP ABAP Integration",
+    id: "crm-sap",
+    title: "CRM & SAP Integration",
+    subtitle: "Customer Records & Backend Sync",
     category: "Full Stack Web",
-    badge: "Full-Stack CRM & SAP ABAP Integration",
-    period: "2023 -- 2024",
+    badge: "Enterprise Integration",
+    period: "2023 – 2024",
     client: "Synozon Technology",
     description:
-      "Designed and implemented a full-stack, enterprise-grade Customer Relationship Management (CRM) engine built with React.js, Node.js, Express.js, and JavaScript, tailored for customer interaction tracking, account hierarchy management, and real-time backend synchronization. Engineered a high-throughput REST API integration layer linking the front-end CRM platform with SAP ABAP Integration services. Integrated MongoDB Atlas and MongoDB Compass for multi-tier data persistence, automating data flows for business partners, sales order pipelines, and account financial limits, effectively eliminating cross-department data silos, reducing manual data-entry errors by 40%, and delivering a unified 360-degree customer view for sales and support operations.",
-    features: [
-      "Engineered responsive front-end customer interaction modules and event-driven interfaces using React.js, JavaScript, and custom controllers.",
-      "Built high-performance backend microservices and REST APIs using Node.js and Express.js for account hierarchy and pipeline management.",
-      "Exposed legacy ABAP database tables into secure REST/SOAP web services using SAP ABAP Integration and middleware, reducing end-to-end data latency from hours to real-time.",
-      "Automated critical data flows for business partners, sales order pipelines, and account financial credit limits with comprehensive Postman test collections.",
-      "Developed custom Remote Function Calls (RFCs) and User Exits/BAdIs for transaction processing in ABAP.",
-      "Managed multi-tier data persistence and visual query profiling across MongoDB Atlas and MongoDB Compass with secure API gateways and OAuth 2.0.",
-      "Leveraged SAP GUI customizing tools and Transaction Codes including SPROXY and BD64.",
-      "Eliminated cross-department data silos and reduced manual data-entry errors by 40%, delivering a unified 360-degree customer view for sales and support operations."
+      "A full-stack customer relationship management application integrated with SAP ABAP services to manage customer records, sales workflows, and backend data synchronization through REST APIs and MongoDB.",
+    highlights: [
+      "React.js UI for customer profiles, account hierarchies, and orders",
+      "Node.js and Express.js REST APIs synchronized with SAP ABAP services",
+      "MongoDB persistence with Postman collections for API verification",
     ],
-    architecture: {
-      frontend: "React.js, JavaScript, Responsive UI Controllers",
-      backend: "Node.js, Express.js, REST APIs",
-      integration: "SAP ABAP Integration, RFCs, SPROXY, BD64",
-      databaseInfra: "MongoDB Atlas, MongoDB Compass, Secure API Gateways",
-      apiTesting: "Postman API Collections, OAuth 2.0 Identity Providers"
+    tech: ["React.js", "Node.js", "Express.js", "MongoDB", "SAP ABAP", "Postman"],
+    modal: {
+      overview:
+        "A CRM web application connecting customer-facing React interfaces and Node.js/Express.js APIs with SAP ABAP backend workflows.",
+      problem:
+        "Customer interactions, ticket updates, and order records needed consistent synchronization between web CRM workflows and SAP ABAP backend tables.",
+      contribution: [
+        "Built CRM screens using React.js and JavaScript for customer and order tracking.",
+        "Developed Node.js and Express.js REST APIs for account and workflow operations.",
+        "Worked on SAP ABAP integration, RFCs, and ticket/order synchronization.",
+        "Managed MongoDB queries and tested API endpoints using Postman.",
+      ],
+      features: [
+        "Customer profile, interaction history, and order-tracking modules",
+        "REST API layer connecting frontend workflows with SAP ABAP services",
+        "MongoDB Atlas and Compass workflows for record management and inspection",
+        "Postman test collections and OAuth 2.0 authentication support",
+      ],
+      architecture: {
+        Frontend: "React.js, JavaScript",
+        Backend: "Node.js, Express.js, REST APIs",
+        Integration: "SAP ABAP (RFCs, B2B Ticket Sync)",
+        Database: "MongoDB",
+        Testing: "Postman, OAuth 2.0",
+      },
+      challenges: [
+        "Aligning asynchronous REST payloads with legacy SAP ABAP data formats.",
+      ],
+      results: [
+        "Streamlined synchronization between customer support records and backend order workflows.",
+      ],
+      fullTech: ["React.js", "JavaScript", "Node.js", "Express.js", "REST APIs", "MongoDB", "SAP ABAP", "Postman", "OAuth 2.0"],
     },
-    tech: [
-      "Node.js",
-      "React.js",
-      "Express.js",
-      "JavaScript",
-      "Postman",
-      "REST APIs",
-      "MongoDB Atlas",
-      "MongoDB Compass",
-      "SAP ABAP Integration",
-      "OAuth 2.0"
-    ],
-    metrics: [
-      { label: "Data Latency", val: "Hours to Real-Time" },
-      { label: "Manual Data Errors", val: "Reduced by 40%" },
-      { label: "Backend Stack", val: "Node.js & Express.js" },
-      { label: "Customer View", val: "Unified 360° View" }
-    ],
-    color: "from-sky-600 to-indigo-600"
   },
   {
-    id: "embedded-suite",
-    title: "Assistive Robotics & Cloud Emergency SOS System",
-    subtitle: "Raspberry Pi 5 & Cloud Emergency Bots (Telegram / WhatsApp)",
+    id: "smart-wheelchair",
+    title: "Smart Assistive Wheelchair",
+    subtitle: "Sensor-Based Mobility Prototype",
     category: "Embedded / IoT",
-    badge: "Hardware & Robotics",
-    period: "2021 -- 2023",
-    client: "Pantech R&D / Assistive Tech",
+    badge: "Prototype",
+    period: "2021 – 2023",
+    client: "Pantech Solutions R&D",
     description:
-      "An AI-powered assistive mobility platform driven exclusively by Raspberry Pi 5. Integrates real-time ultrasonic and IR sensor monitoring, automated motor control, and cloud emergency notification bots (Telegram Bot & WhatsApp Bot) that instantly dispatch SOS alerts with live telemetry and GPS coordinates to Ambulance services, Family Members, and Police Stations during emergencies or falls.",
-    features: [
-      "Blind Man Wheelchair: AI-enabled wheelchair powered exclusively by Raspberry Pi 5 with ultrasonic and IR sensors for obstacle detection, autonomous collision avoidance, and automatic emergency stopping",
-      "Cloud Emergency SOS Dispatch: Integrated Telegram Bot & WhatsApp Bot cloud integration that automatically triggers instant emergency alerts with location coordinates to Ambulance (EMS), Family Members, and Police Station upon fall/impact or distress trigger",
-      "EV Vehicle Prototype: Design integrating embedded systems and AI, microcontroller battery monitoring, and PWM motor control",
-      "Single Board Computer: Dedicated high-performance Raspberry Pi 5 running Linux SBC architecture with Embedded C and Python automation"
+      "An assistive mobility prototype built with Raspberry Pi, ultrasonic and IR obstacle sensors, automated motor control, and prototype emergency notification alerts via messaging bot webhooks.",
+    highlights: [
+      "Ultrasonic and IR sensors for obstacle detection and automatic stopping",
+      "Embedded motor control written in Python and Embedded C",
+      "Prototype alert workflow sending location notifications via bot webhooks",
     ],
-    architecture: {
-      hardware: "Raspberry Pi 5 (Broadcom 64-bit Quad-Core SBC)",
-      cloudAlerts: "Telegram Bot API, WhatsApp Bot (Cloud Webhooks)",
-      emergencyContacts: "Ambulance (EMS), Family Members, Police Station",
-      firmware: "Python, Embedded C, C++, Linux Services",
-      sensors: "Ultrasonic, IR, Gyro/Accelerometer, Relays, Motor Drivers"
+    tech: ["Raspberry Pi", "Embedded C", "Python", "Sensors", "GPIO", "MQTT"],
+    modal: {
+      overview:
+        "An embedded assistive wheelchair prototype exploring sensor-driven obstacle avoidance, automated motor braking, and emergency alert messaging.",
+      contribution: [
+        "Integrated ultrasonic and IR sensors with motor drivers via GPIO.",
+        "Wrote obstacle-detection and automatic stop control logic in Python and Embedded C.",
+        "Implemented prototype webhook alert integration to notify configured contacts.",
+      ],
+      features: [
+        "Real-time obstacle proximity sensing using ultrasonic and IR modules",
+        "Automated motor deceleration and emergency stop on close obstacles",
+        "Prototype alert dispatch via messaging bot webhooks (demonstration/test setup)",
+        "Companion EV prototype work covering battery monitoring and PWM motor control",
+      ],
+      architecture: {
+        Controller: "Raspberry Pi (Linux SBC), GPIO",
+        Sensors: "Ultrasonic, IR, Gyro/Accelerometer",
+        Actuation: "Relays, Motor Drivers",
+        Firmware: "Python, Embedded C, C++",
+        Alerts: "Messaging Bot Webhooks (Prototype)",
+      },
+      challenges: [
+        "Filtering noisy sensor readings to avoid false emergency stops during movement.",
+      ],
+      fullTech: ["Raspberry Pi", "Embedded C", "C/C++", "Python", "Sensors", "GPIO", "Robotics"],
     },
-    tech: ["Raspberry Pi 5", "Telegram Bot API", "WhatsApp Bot", "Cloud Emergency Alerts", "Embedded C", "C/C++", "Python", "Sensors", "Robotics"],
-    metrics: [
-      { label: "Core SBC", val: "Raspberry Pi 5" },
-      { label: "Cloud Alerts", val: "Telegram / WhatsApp" },
-      { label: "Emergency Dispatch", val: "Ambulance, Family, Police" }
-    ],
-    color: "from-teal-600 to-indigo-600"
   },
   {
-    id: "auto-robo-assistant",
-    title: "Auto Robo Assistant for Elderly Care",
-    subtitle: "Autonomous Healthcare & Patient Monitoring Robot without Caregiver Presence",
+    id: "elderly-care-robot",
+    title: "Elderly Care Robot",
+    subtitle: "Assistive Monitoring Robot Prototype",
     category: "Embedded / IoT",
-    badge: "AI Healthcare Robotics",
-    period: "2022 -- 2023",
-    client: "Assistive Healthcare & Robotics R&D",
+    badge: "Prototype",
+    period: "2022 – 2023",
+    client: "Pantech Solutions R&D",
     description:
-      "An autonomous healthcare assistant robot designed for elderly patients living independently or without immediate caregiver presence. The robot continuously cares for the patient using integrated medical and environmental sensors, provides spoken medication instructions via Text-to-Speech (TTS), navigates rooms using LiDAR SLAM and IR track guidance, and leverages web camera vision (YOLOv8 & PyTorch) for skeleton tracking, fall detection, and facial recognition. In critical emergencies, it coordinates an automated multi-tier emergency response via WhatsApp Bot—contacting in-range Ambulances (or nearby Hospitals if none in range), sounding an external gate buzzer to alert neighbors, and simultaneously notifying the patient's family and the Police Station for emergency road traffic clearance.",
-    features: [
-      "Autonomous Elderly Care Without Caregiver: Round-the-clock patient monitoring, companion interaction, and emergency safety when a human caregiver is not present.",
-      "Pulse Oximeter (MAX30102): Integrated touch-pad and armrest sensor measuring patient heart rate (BPM) and blood oxygen saturation (SpO₂) in real time.",
-      "Temperature & Humidity (DHT22): Monitors living space ambient temperature and humidity to ensure indoor conditions remain safe and comfortable for the senior.",
-      "Medication Guidance & Text-to-Speech (TTS): Speech processing module audibly instructs the patient on scheduled medication dosages, hydration, and healthcare steps.",
-      "LiDAR Room Mapping & IR Track Guidance: Room SLAM mapping, autonomous path planning, and real-time obstacle avoidance via LiDAR, with IR sensors guiding along designated floor tracks to reach the patient.",
-      "Web Camera AI Vision (YOLOv8 & PyTorch): Real-time human skeleton pose estimation, rapid fall detection, and facial recognition to verify patient identity.",
-      "IMU (MPU6050) Stability & Collision Detection: 6-axis inertial measurement unit maintains robot balance, tilt stability, and detects if the robot tips or contacts an object.",
-      "Multi-Tier WhatsApp Bot Emergency Dispatch: Automatically queries ambulances in range via WhatsApp Bot; if none are available in range, seamlessly re-routes the emergency call to the nearest Hospital.",
-      "Perimeter Gate Buzzer & Police Traffic Clearance: Activates an audible siren buzzer near the front gate to alert neighbors, while dispatching instant alerts to the patient's family and Police Station to clear road traffic in critical moments.",
-      "Robotics Control & Telemetry Dashboard: Built on Raspberry Pi 4, ROS (Robot Operating System), DC geared motors, MQTT IoT protocol, and a responsive HTML/CSS/JavaScript web dashboard."
+      "A robotic assistance prototype combining environmental and vital-sign sensors, room navigation, camera-based fall detection, spoken medication reminders, and prototype emergency alert workflows to support elderly care.",
+    highlights: [
+      "Vital-sign and climate sensing with MAX30102 and DHT22 modules",
+      "LiDAR navigation, IR track guidance, and MPU6050 tilt stability",
+      "Camera fall detection (YOLOv8) with spoken reminders and prototype alerts",
     ],
-    architecture: {
-      controller: "Raspberry Pi 4, ROS (Robot Operating System), DC Geared Motors",
-      vitalsSensors: "MAX30102 Pulse Oximeter (Heart Rate & SpO₂), DHT22 (Temp & Humidity)",
-      navigation: "LiDAR (Room Mapping, SLAM, Path Planning), IR Sensor (Track Navigation), Ultrasonic",
-      aiVision: "Web Camera, YOLOv8, PyTorch, OpenCV (Skeleton Tracking, Fall Detection, Face ID)",
-      speechAudio: "Speech Processing & Text-to-Speech (TTS) Medication Reminders",
-      stability: "MPU6050 6-Axis IMU (Robot Tilt, Balance & Collision Detection)",
-      emergencyBot: "WhatsApp Bot (Ambulance in range / Hospital, Family, Police Traffic Clearance)",
-      gateAlarm: "Perimeter Gate Buzzer (Neighbor Alert) & MQTT IoT Messaging",
-      webPortal: "HTML, CSS, JavaScript (Real-Time Sensor & Vitals Dashboard)"
+    tech: ["Raspberry Pi", "ROS", "Python", "LiDAR", "YOLO", "MQTT"],
+    modal: {
+      overview:
+        "An assistive healthcare robot prototype designed to demonstrate remote patient monitoring, room navigation, medication reminders, and alert workflows when a caregiver is away.",
+      contribution: [
+        "Integrated MAX30102 pulse oximeter, DHT22 climate, and MPU6050 IMU sensors.",
+        "Implemented LiDAR room mapping, IR track following, and ROS motor control.",
+        "Added YOLOv8 camera-based pose/fall detection and text-to-speech medication prompts.",
+        "Built a prototype MQTT web dashboard and automated alert notification script.",
+      ],
+      features: [
+        "Heart rate/SpO2 sensing (MAX30102) and ambient climate monitoring (DHT22)",
+        "Room mapping and navigation with LiDAR and IR floor-track sensors",
+        "Tilt and impact monitoring via 6-axis IMU (MPU6050)",
+        "Camera-based pose estimation and fall detection using YOLOv8 and PyTorch",
+        "Text-to-speech (TTS) reminders for medication schedules",
+        "Prototype buzzer and messaging-bot alert workflow for configured test contacts",
+      ],
+      architecture: {
+        Controller: "Raspberry Pi, ROS, DC Geared Motors",
+        Sensors: "MAX30102, DHT22, MPU6050, IR, Ultrasonic",
+        Navigation: "LiDAR SLAM, IR Track Guidance",
+        Vision: "Web Camera, YOLOv8, PyTorch, OpenCV",
+        AudioAndUI: "Text-to-Speech (TTS), MQTT, HTML/CSS/JS Dashboard",
+      },
+      challenges: [
+        "Coordinating navigation, sensor polling, and vision inference on constrained embedded hardware.",
+      ],
+      fullTech: ["Raspberry Pi", "ROS", "Python", "LiDAR", "YOLOv8", "PyTorch", "OpenCV", "MQTT", "Sensors", "TTS", "JavaScript"],
     },
-    tech: [
-      "Raspberry Pi 4",
-      "ROS",
-      "Python",
-      "WhatsApp Bot",
-      "LiDAR",
-      "YOLOv8",
-      "PyTorch",
-      "OpenCV",
-      "Pulse Oximeter (MAX30102)",
-      "DHT22 (Temp & Humidity)",
-      "IMU (MPU6050)",
-      "IR Sensor",
-      "Ultrasonic Sensor",
-      "Speech Processing (TTS)",
-      "MQTT",
-      "HTML",
-      "CSS",
-      "JavaScript",
-      "DC Geared Motors"
-    ],
-    metrics: [
-      { label: "Vitals Monitored", val: "SpO₂, Pulse & Temp" },
-      { label: "Emergency Dispatch", val: "WhatsApp Bot & Siren" },
-      { label: "Navigation & SLAM", val: "LiDAR & IR Track" },
-      { label: "AI Vision & Falls", val: "YOLOv8 & Skeleton" }
-    ],
-    color: "from-rose-600 via-pink-600 to-amber-600"
-  }
+  },
 ];
 
 export const systemPipelines = [
   {
     id: "gujmarg-flow",
-    title: "GujMarg Complaint & CMO Escalation Pipeline",
-    description: "How citizen complaints flow from submission to automated officer dispatch, audit, and escalation up to the CMO.",
+    tabLabel: "GujMarg",
+    title: "GujMarg Complaint & Escalation Flow",
     steps: [
       {
         step: "01",
-        title: "Citizen Submission",
-        desc: "Citizen registers road damage/issue via portal with GPS coordinates & media upload."
+        title: "Complaint Submission",
+        desc: "Citizens submit road issues with location coordinates and supporting media.",
       },
       {
         step: "02",
-        title: "Automated Routing & RBAC",
-        desc: "System inspects GIS boundaries & category to assign directly to responsible road officer."
+        title: "Automated Assignment",
+        desc: "The backend routes complaints to the responsible officer by jurisdiction and category.",
       },
       {
         step: "03",
-        title: "SLA Escalation (Up to CMO)",
-        desc: "Automated cron daemon monitors response windows; auto-escalates unresolved issues hierarchically all the way to the CMO."
+        title: "SLA Escalation",
+        desc: "Scheduled checks escalate unresolved complaints hierarchically up to the CMO.",
       },
       {
         step: "04",
-        title: "Officer Action & Verification",
-        desc: "Officer completes repair with geo-tagged proof photo; citizen & web audit modules review resolution."
+        title: "Resolution & Audit",
+        desc: "Officers update repair status with proof photos for citizen and web audit review.",
       },
       {
         step: "05",
-        title: "Archival & Ranking Cron",
-        desc: "Daily midnight job updates officer efficiency index, generates audit metrics, and archives closed tickets."
-      }
-    ]
+        title: "Ranking & Archival",
+        desc: "Daily Cron jobs update officer rankings and archive closed records.",
+      },
+    ],
   },
   {
     id: "vision-flow",
-    title: "YOLOv11 Road Asset Detection & Deduplication Pipeline",
-    description: "High-scale video processing architecture for automated highway furniture inventory.",
+    tabLabel: "Road Asset Detection",
+    title: "Road Asset Detection Pipeline",
     steps: [
       {
         step: "01",
-        title: "Video Survey Ingestion",
-        desc: "Dashcam / survey vehicle video files ingested and sliced into synchronized keyframe batches."
+        title: "Video Ingestion",
+        desc: "Survey video footage is ingested and split into frame batches.",
       },
       {
         step: "02",
-        title: "Redis Task Queue Worker",
-        desc: "Asynchronous worker pool pulls frame batches to avoid GPU throttling and memory bottlenecks."
+        title: "Redis Job Queue",
+        desc: "Worker processes pull frame batches asynchronously from Redis.",
       },
       {
         step: "03",
-        title: "YOLOv11 Batch Inference",
-        desc: "Deep learning model detects road assets (guardrails, signs, milestones) with bounding boxes & class confidence."
+        title: "YOLO Inference",
+        desc: "YOLOv11 detects road signs, guard rails, and kilometre stones with bounding boxes.",
       },
       {
         step: "04",
-        title: "Chainage Deduplication",
-        desc: "Custom spatial algorithm filters out identical assets appearing across multiple continuous frames."
+        title: "Deduplication",
+        desc: "Chainage-based matching removes repeat detections across adjacent frames.",
       },
       {
         step: "05",
-        title: "PostgreSQL & Prisma Sync",
-        desc: "Persists deduplicated inventory records with highway chainage markers for GIS reporting & client dashboards."
-      }
-    ]
+        title: "Database Sync",
+        desc: "Structured asset records are stored in PostgreSQL through Prisma ORM.",
+      },
+    ],
   },
   {
     id: "nirupaa-flow",
-    title: "Nirupaa E-Commerce Order & Media Pipeline (Self-Developed)",
-    description: "Full-stack self-developed fashion retail platform: product catalog, JWT auth & RBAC, cart checkout, and automated Sharp/Cloudinary media compression.",
+    tabLabel: "Nirupaa",
+    title: "Nirupaa Order & Media Flow",
     steps: [
       {
         step: "01",
-        title: "Catalog & Filtering",
-        desc: "Customers query product catalogs with real-time category, size, price, and clothing taxonomy filters via React."
+        title: "Browse & Filter",
+        desc: "Users search and filter clothing items by category, size, and price.",
       },
       {
         step: "02",
-        title: "Cart & JWT Authentication",
-        desc: "Manages persistent cart state and enforces secure JWT authentication and RBAC for customers and admin dashboard."
+        title: "Cart & Auth",
+        desc: "Cart state syncs with JWT authentication and RBAC for admin actions.",
       },
       {
         step: "03",
-        title: "Order Flow & MongoDB Atlas",
-        desc: "Validates order items, shipping details, and transactions; persists records to MongoDB Atlas cloud database."
+        title: "Order Storage",
+        desc: "Validated checkout orders are persisted in MongoDB via Mongoose.",
       },
       {
         step: "04",
-        title: "Multer & Sharp Optimization",
-        desc: "Product image uploads are dynamically resized, compressed, and converted to modern WebP format via Sharp and Multer."
+        title: "Image Processing",
+        desc: "Multer receives uploaded product photos and Sharp resizes and compresses them.",
       },
       {
         step: "05",
-        title: "Cloudinary CDN & Vercel Deploy",
-        desc: "Optimized media assets stored on Cloudinary CDN for instant edge delivery with Vercel frontend and backend hosting."
-      }
-    ]
+        title: "Media Hosting",
+        desc: "Processed assets are stored on Cloudinary and served to the React storefront.",
+      },
+    ],
   },
   {
     id: "tracking-flow",
-    title: "BoT-SORT Vehicle Tracking & Pan-India Traffic Pipeline",
-    description: "Real-time highway traffic video processing pipeline identifying high-density roads across India with multi-object trajectory tracking.",
+    tabLabel: "Vehicle Tracking",
+    title: "Vehicle Detection & Tracking Flow",
     steps: [
       {
         step: "01",
-        title: "OpenCV Stream Reader",
-        desc: "Ingests highway camera video feeds, normalizes frame rates, and performs preprocessing filters in Python."
+        title: "Frame Capture",
+        desc: "OpenCV reads traffic videos and prepares frames for detection.",
       },
       {
         step: "02",
-        title: "YOLO Object Detection",
-        desc: "Deep learning models detect vehicle classes (cars, buses, trucks, bikes) with high confidence bounding boxes."
+        title: "Vehicle Detection",
+        desc: "YOLO identifies cars, buses, trucks, and two-wheelers in each frame.",
       },
       {
         step: "03",
-        title: "BoT-SORT Multi-Object Tracking",
-        desc: "Applies motion compensation and Kalman filtering to maintain persistent vehicle IDs across occlusions and speeds."
+        title: "Object Tracking",
+        desc: "BoT-SORT links detections across frames to retain persistent vehicle IDs.",
       },
       {
         step: "04",
-        title: "Pan-India Density Analytics",
-        desc: "Analyzes vehicular volume, congestion trends, and flow rates to pinpoint high-density highway corridors across India."
+        title: "Traffic Analysis",
+        desc: "Aggregated counts help evaluate vehicle density across highway corridors.",
       },
       {
         step: "05",
-        title: "Dataset Curation & Annotation",
-        desc: "Utilizes LabelImg and Label Studio to curate real-world traffic edge cases for ongoing model accuracy training."
-      }
-    ]
+        title: "Dataset Iteration",
+        desc: "Edge cases are annotated in Label Studio and LabelImg to refine models.",
+      },
+    ],
   },
   {
     id: "crm-flow",
-    title: "Full-Stack CRM & SAP ABAP Integration Pipeline",
-    description: "Enterprise CRM engine linking React.js frontend with Node.js/Express.js REST APIs, MongoDB Atlas/Compass, and SAP ABAP Integration.",
+    tabLabel: "CRM & SAP",
+    title: "CRM & SAP ABAP Sync Flow",
     steps: [
       {
         step: "01",
-        title: "React.js & JavaScript Frontend Event Intake",
-        desc: "Captures account interactions, business partner inquiries, and sales pipeline updates via responsive React.js components and JavaScript controllers."
+        title: "React Intake",
+        desc: "Sales and support teams update customer records and orders in React.js.",
       },
       {
         step: "02",
-        title: "Node.js & Express.js REST API Gateway",
-        desc: "Node.js and Express.js backend microservices authenticate requests using OAuth 2.0 and orchestrate event-driven sales order payloads."
+        title: "REST API Layer",
+        desc: "Node.js and Express.js APIs validate payloads and enforce authentication.",
       },
       {
         step: "03",
-        title: "SAP ABAP Integration & Middleware",
-        desc: "Exposes and connects legacy ABAP tables and Remote Function Calls (RFCs, SPROXY, BD64) into secure REST/SOAP web services in real time."
+        title: "SAP ABAP Bridge",
+        desc: "REST requests synchronize tickets and orders with SAP ABAP services.",
       },
       {
         step: "04",
-        title: "MongoDB Atlas & Compass Persistence",
-        desc: "Persists customer master data, interaction logs, and pipeline stages in MongoDB Atlas, visually audited and indexed using MongoDB Compass."
+        title: "MongoDB Storage",
+        desc: "Customer interactions and workflow logs are stored in MongoDB.",
       },
       {
         step: "05",
-        title: "Postman Verification & 360° Customer View",
-        desc: "Automated Postman test collections validate end-to-end API payloads, reducing manual data-entry errors by 40% and delivering a unified 360° customer view."
-      }
-    ]
+        title: "API Verification",
+        desc: "Postman collections verify endpoint responses and sync consistency.",
+      },
+    ],
   },
   {
     id: "embedded-flow",
-    title: "Raspberry Pi 5 Assistive Robotics & Cloud SOS Pipeline",
-    description: "Autonomous obstacle detection, motor safety, and cloud emergency dispatch to Ambulance, Family, and Police.",
+    tabLabel: "Smart Wheelchair",
+    title: "Smart Wheelchair Prototype Flow",
     steps: [
       {
         step: "01",
-        title: "Ultrasonic & IR Scanning",
-        desc: "Raspberry Pi 5 continuously samples ultrasonic and IR sensor arrays to measure surrounding obstacle proximity in real time."
+        title: "Sensor Polling",
+        desc: "Ultrasonic and IR sensors continuously measure nearby obstacles.",
       },
       {
         step: "02",
-        title: "Autonomous Collision Avoidance",
-        desc: "Embedded control algorithms trigger automatic motor deceleration and emergency stopping when obstacles are detected."
+        title: "Obstacle Response",
+        desc: "Motor control slows or halts movement when an obstacle enters range.",
       },
       {
         step: "03",
-        title: "Distress / Fall Detection",
-        desc: "Onboard sensors or manual SOS button triggers emergency state detection on the wheelchair or assistive robot."
+        title: "Alert Trigger",
+        desc: "An impact event or manual button activates the emergency state.",
       },
       {
         step: "04",
-        title: "Cloud Bot Webhook Trigger",
-        desc: "Raspberry Pi 5 immediately sends cloud webhook dispatches to Telegram Bot API and WhatsApp Cloud Bot with live GPS coordinates."
+        title: "Webhook Dispatch",
+        desc: "A Raspberry Pi script sends a prototype alert payload via messaging bot APIs.",
       },
       {
         step: "05",
-        title: "Multi-Contact SOS Dispatch",
-        desc: "Simultaneous emergency SOS alerts delivered instantly to 🚑 Ambulance (EMS), 👨‍👩‍👧 Family Members, and 🚓 Police Station."
-      }
-    ]
+        title: "Contact Notification",
+        desc: "Configured test contacts receive status details and coordinates.",
+      },
+    ],
   },
   {
     id: "auto-robo-flow",
-    title: "Auto Robo Assistant Elderly Care & Emergency Pipeline",
-    description: "Autonomous senior patient monitoring, LiDAR room mapping, YOLOv8 fall detection, medication TTS, and multi-tier WhatsApp emergency dispatch.",
+    tabLabel: "Elderly Care Robot",
+    title: "Elderly Care Robot Prototype Flow",
     steps: [
       {
         step: "01",
-        title: "LiDAR Room Mapping & IR Track Navigation",
-        desc: "LiDAR executes room SLAM mapping, autonomous path planning, and real-time obstacle avoidance; IR sensors guide the robot along designated tracks directly to the patient's bedside or chair."
+        title: "Room Navigation",
+        desc: "LiDAR mapping and IR track sensors guide the robot around obstacles.",
       },
       {
         step: "02",
-        title: "Patient Vitals (SpO₂/Pulse) & Climate Monitoring",
-        desc: "Touch-pad / armrest MAX30102 pulse oximeter reads SpO₂ & heart rate; DHT22 monitors room ambient temperature & humidity to ensure safe, comfortable conditions for the senior."
+        title: "Vitals & Climate",
+        desc: "MAX30102 and DHT22 read heart rate, SpO2, temperature, and humidity.",
       },
       {
         step: "03",
-        title: "YOLOv8 Skeleton Tracking, Fall Detection & Face ID",
-        desc: "Web camera streams frames to YOLOv8 & PyTorch to perform human skeleton pose tracking, facial recognition patient verification, and instant slip/fall accident detection."
+        title: "Fall Detection",
+        desc: "A web camera running YOLOv8 tracks posture to flag possible falls.",
       },
       {
         step: "04",
-        title: "Spoken Medication Guidance & IMU Balance",
-        desc: "Text-to-Speech (TTS) speech processing speaks audible medication schedules and health instructions; MPU6050 6-axis IMU continuously maintains robot tilt balance and detects physical impacts."
+        title: "Audio & Balance",
+        desc: "Text-to-speech gives medication prompts while MPU6050 monitors tilt.",
       },
       {
         step: "05",
-        title: "WhatsApp SOS, Gate Siren & Police Clearance",
-        desc: "In emergencies: WhatsApp Bot checks in-range Ambulances (or routes to nearest Hospital), sounds entrance gate buzzer for neighbors, and alerts Family & Police to clear road traffic."
-      }
-    ]
-  }
+        title: "Prototype Alerting",
+        desc: "MQTT, a local buzzer, and bot webhooks notify configured test contacts.",
+      },
+    ],
+  },
 ];
 
 export const educationData = [
   {
-    degree: "Bachelor of Technology in Computer Science and Engineering",
+    degree: "B.Tech – Computer Science and Engineering",
     institution: "Andhra University",
-    location: "Visakhapatnam, Andhra Pradesh",
-    period: "2015 -- 2019",
-    grade: "Passed Out in 2019",
-    details: "Comprehensive coursework in Data Structures, Algorithms, Database Systems, Computer Networks, and Software Engineering."
+    location: "Visakhapatnam",
+    period: "2015–2019",
   },
   {
-    degree: "Intermediate -- MPC (Maths, Physics, Chemistry)",
+    degree: "Intermediate – MPC",
     institution: "Narayana Junior College",
-    location: "Nidadavole, Andhra Pradesh",
-    period: "2013 -- 2015",
-    grade: "Passed Out in 2015",
-    details: "Foundational mathematics, physics, analytical reasoning, and competitive aptitude."
-  }
+    location: "Nidadavole",
+    period: "2013–2015",
+  },
 ];
 
 export const achievementsData = [
   {
     title: "Best Trainee Certificate",
     issuer: "Karpagam Engineering College, Coimbatore",
-    description: "Awarded Best Trainee Certificate from Karpagam Engineering College, Coimbatore.",
-    icon: "Award"
+    category: "technical",
+    icon: "Award",
   },
   {
     title: "Robotics Programs & Project Presentations",
     issuer: "Karpagam Engineering College, Coimbatore",
-    description: "Participated in Robotics programs and project presentations at Karpagam Engineering College.",
-    icon: "Cpu"
+    category: "technical",
+    icon: "Cpu",
   },
   {
-    title: "1st Place -- Basketball & Cricket Championship",
-    issuer: "NBA (Nidadavole Basketball Assoc) & (Nidadavole Cricket Assoc)",
-    description: "Won 1st place in NBA (Nidadavole Basketball Assoc) and Nidadavole Cricket Assoc.",
-    icon: "Trophy"
-  }
+    title: "1st Place – Basketball & Cricket",
+    issuer: "Nidadavole Basketball Assoc & Nidadavole Cricket Assoc",
+    category: "sports",
+    icon: "Trophy",
+  },
 ];
