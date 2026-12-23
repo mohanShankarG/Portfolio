@@ -14,6 +14,35 @@
   }
 }
 
+/* Global text selection styling (dark & light mode, including gradient text) */
+::selection,
+*::selection {
+  background-color: #2563EB;
+  color: #FFFFFF;
+  -webkit-text-fill-color: #FFFFFF;
+  text-shadow: none;
+}
+
+::-moz-selection,
+*::-moz-selection {
+  background-color: #2563EB;
+  color: #FFFFFF;
+  text-shadow: none;
+}
+
+.bg-clip-text.text-transparent::selection {
+  background-color: #2563EB;
+  color: #FFFFFF;
+  -webkit-text-fill-color: #FFFFFF;
+  text-shadow: none;
+}
+
+.bg-clip-text.text-transparent::-moz-selection {
+  background-color: #2563EB;
+  color: #FFFFFF;
+  text-shadow: none;
+}
+
 /* Custom Scrollbar */
 ::-webkit-scrollbar {
   width: 8px;
@@ -53,10 +82,15 @@ html.light .bg-grid-pattern {
     linear-gradient(to bottom, rgba(15, 23, 42, 0.05) 1px, transparent 1px);
 }
 
-/* Light theme global surface/text overrides */
+/* Theme global surface/text overrides */
 html.light body {
   background-color: #f8fafc;
   color: #0f172a;
+}
+
+html.dark body {
+  background-color: #020617;
+  color: #f1f5f9;
 }
 
 /* Focus-visible accessibility */
