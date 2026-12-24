@@ -9,8 +9,10 @@ import {
   Bot,
   Layers,
   Info,
+  Route,
 } from 'lucide-react';
 import { systemPipelines } from '../data/portfolioData';
+import TechnologyTooltip from './TechnologyTooltip';
 
 export default function ArchitectureVisualizer() {
   const [activePipelineId, setActivePipelineId] = useState(systemPipelines[0].id);
@@ -23,6 +25,8 @@ export default function ArchitectureVisualizer() {
     switch (id) {
       case 'gujmarg-flow':
         return <ShieldCheck size={16} />;
+      case 'road-condition-flow':
+        return <Route size={16} />;
       case 'vision-flow':
         return <Eye size={16} />;
       case 'nirupaa-flow':
@@ -52,11 +56,11 @@ export default function ArchitectureVisualizer() {
           </h2>
         </div>
 
-        {/* Horizontally scrollable tabs on mobile, wrapped centered on tablet/desktop */}
+        {/* Horizontally scrollable tabs on mobile, balanced 4×2 grid on tablet/desktop */}
         <div
           role="tablist"
           aria-label="System architecture workflows"
-          className="flex flex-nowrap md:flex-wrap overflow-x-auto md:overflow-visible no-scrollbar snap-x md:justify-center gap-2 mb-6 pb-1"
+          className="flex flex-nowrap md:grid md:grid-cols-4 overflow-x-auto md:overflow-visible no-scrollbar snap-x gap-2.5 mb-6 pb-1 max-w-5xl mx-auto"
         >
           {systemPipelines.map((pipe) => {
             const isActive = activePipelineId === pipe.id;
@@ -70,9 +74,9 @@ export default function ArchitectureVisualizer() {
                   setActivePipelineId(pipe.id);
                   setActiveStepIndex(0);
                 }}
-                className={`snap-start shrink-0 inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-sm font-semibold transition-colors whitespace-nowrap ${
+                className={`snap-start shrink-0 md:shrink inline-flex items-center justify-center gap-1.5 px-3.5 py-2.5 rounded-xl text-sm font-semibold transition-colors whitespace-nowrap ${
                   isActive
-                    ? 'bg-cyan-500 light:bg-sky-600 text-slate-950 light:text-white ring-2 ring-cyan-400/50 light:ring-sky-500/40'
+                    ? 'bg-cyan-500 light:bg-sky-700 text-slate-950 light:text-white ring-2 ring-cyan-400/50 light:ring-sky-500/40'
                     : 'bg-slate-900 light:bg-slate-100 text-slate-300 light:text-slate-700 border border-slate-700 light:border-slate-300 hover:border-cyan-500/60'
                 }`}
               >
@@ -92,8 +96,16 @@ export default function ArchitectureVisualizer() {
             <span>{activePipeline.title}</span>
           </h3>
 
-          {/* Step Selector Grid */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3">
+          {/* Step Selector Grid (horizontally scrollable for 6+ steps on mobile, balanced rows on desktop) */}
+          <div
+            className={
+              activePipeline.steps.length > 5
+                ? `flex flex-nowrap sm:grid sm:grid-cols-2 md:grid-cols-3 ${
+                    activePipeline.steps.length === 12 ? 'lg:grid-cols-6' : 'lg:grid-cols-5'
+                  } overflow-x-auto sm:overflow-visible no-scrollbar snap-x gap-3 pb-1 sm:pb-0`
+                : 'grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3'
+            }
+          >
             {activePipeline.steps.map((st, idx) => {
               const isActive = activeStepIndex === idx;
               return (
@@ -102,7 +114,9 @@ export default function ArchitectureVisualizer() {
                   key={st.step}
                   aria-current={isActive ? 'step' : undefined}
                   onClick={() => setActiveStepIndex(idx)}
-                  className={`p-4 rounded-xl border text-left transition-colors duration-200 ${
+                  className={`${
+                    activePipeline.steps.length > 5 ? 'shrink-0 w-[180px] sm:w-auto snap-start' : ''
+                  } p-4 rounded-xl border text-left transition-colors duration-200 ${
                     isActive
                       ? 'bg-cyan-950/60 light:bg-sky-50 border-cyan-400 light:border-sky-600'
                       : 'bg-slate-950/60 light:bg-white border-slate-800 light:border-slate-200 hover:border-slate-600 light:hover:border-slate-400'
@@ -112,7 +126,7 @@ export default function ArchitectureVisualizer() {
                     <span
                       className={`text-xs font-mono font-bold px-2 py-0.5 rounded-md ${
                         isActive
-                          ? 'bg-cyan-500 light:bg-sky-600 text-slate-950 light:text-white'
+                          ? 'bg-cyan-500 light:bg-sky-700 text-slate-950 light:text-white'
                           : 'bg-slate-800 light:bg-slate-200 text-slate-200 light:text-slate-700'
                       }`}
                     >
@@ -148,6 +162,18 @@ export default function ArchitectureVisualizer() {
               {activePipeline.steps[activeStepIndex].desc}
             </p>
 
+            {activePipeline.steps[activeStepIndex].tech?.length > 0 && (
+              <div className="flex flex-wrap gap-1.5 pt-1">
+                {activePipeline.steps[activeStepIndex].tech.map((t) => (
+                  <TechnologyTooltip
+                    key={t}
+                    name={t}
+                    className="px-2.5 py-1 rounded-lg text-xs font-mono bg-slate-900 light:bg-slate-100 text-cyan-300 light:text-sky-700 border border-slate-800 light:border-slate-200"
+                  />
+                ))}
+              </div>
+            )}
+
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pt-4 border-t border-slate-800 light:border-slate-200 text-xs sm:text-sm text-slate-400 light:text-slate-600">
               <div className="flex items-center gap-1.5">
                 <Info size={15} className="text-cyan-400 light:text-sky-600 shrink-0" />
@@ -170,7 +196,7 @@ export default function ArchitectureVisualizer() {
                       Math.min(activePipeline.steps.length - 1, prev + 1)
                     )
                   }
-                  className="px-4 py-1.5 rounded-xl bg-cyan-600 light:bg-sky-600 hover:bg-cyan-500 light:hover:bg-sky-500 text-white font-medium text-sm disabled:opacity-40 disabled:pointer-events-none transition-colors"
+                  className="px-4 py-1.5 rounded-xl bg-cyan-600 light:bg-sky-700 hover:bg-cyan-500 light:hover:bg-sky-600 text-white font-medium text-sm disabled:opacity-40 disabled:pointer-events-none transition-colors"
                 >
                   Next
                 </button>

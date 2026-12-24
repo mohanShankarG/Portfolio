@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
-import { Layout, Server, Database, Eye, Wrench, Cpu } from 'lucide-react';
+import { Layout, Server, Database, Eye, Wrench, Cpu, FileSpreadsheet, MonitorCheck, Map } from 'lucide-react';
 import { skillsData } from '../data/portfolioData';
+import TechnologyTooltip from './TechnologyTooltip';
 
 export default function Skills() {
   const [activeCategory, setActiveCategory] = useState('all');
@@ -10,6 +11,9 @@ export default function Skills() {
     backend: Server,
     databases: Database,
     aiAndVision: Eye,
+    gisAndGeospatial: Map,
+    dataProcessingAndAutomation: FileSpreadsheet,
+    desktopAndTesting: MonitorCheck,
     cloudAndTools: Wrench,
     embedded: Cpu,
   };
@@ -35,7 +39,7 @@ export default function Skills() {
             aria-pressed={activeCategory === 'all'}
             className={`px-3.5 py-2 rounded-xl text-sm font-semibold transition-colors ${
               activeCategory === 'all'
-                ? 'bg-cyan-500 light:bg-sky-600 text-slate-950 light:text-white'
+                ? 'bg-cyan-500 light:bg-sky-700 text-slate-950 light:text-white'
                 : 'bg-slate-900 light:bg-white text-slate-300 light:text-slate-700 border border-slate-700 light:border-slate-300 hover:border-cyan-500/60'
             }`}
           >
@@ -53,7 +57,7 @@ export default function Skills() {
                 aria-pressed={isActive}
                 className={`inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-sm font-semibold transition-colors ${
                   isActive
-                    ? 'bg-cyan-500 light:bg-sky-600 text-slate-950 light:text-white'
+                    ? 'bg-cyan-500 light:bg-sky-700 text-slate-950 light:text-white'
                     : 'bg-slate-900 light:bg-white text-slate-300 light:text-slate-700 border border-slate-700 light:border-slate-300 hover:border-cyan-500/60'
                 }`}
               >
@@ -91,12 +95,11 @@ export default function Skills() {
 
                 <div className="flex flex-wrap gap-2">
                   {cat.skills.map((skill) => (
-                    <span
+                    <TechnologyTooltip
                       key={skill}
+                      name={skill}
                       className="px-3 py-1.5 rounded-lg text-sm font-medium bg-slate-950/75 light:bg-slate-100 text-slate-100 light:text-slate-800 border border-slate-800 light:border-slate-200"
-                    >
-                      {skill}
-                    </span>
+                    />
                   ))}
                 </div>
               </div>

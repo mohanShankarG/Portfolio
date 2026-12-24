@@ -7,11 +7,15 @@ import {
   MapPin,
   Building2,
 } from 'lucide-react';
-import { personalInfo } from '../data/portfolioData';
+import { personalInfo, projectsData } from '../data/portfolioData';
 
 export default function Hero() {
   const [imgFailed, setImgFailed] = useState(false);
   const hasProfilePhoto = Boolean(personalInfo.profileImage) && !imgFailed;
+
+  const dynamicStats = personalInfo.stats.map((stat) =>
+    stat.label === 'Projects' ? { ...stat, value: String(projectsData.length) } : stat
+  );
 
   return (
     <section
@@ -50,7 +54,7 @@ export default function Hero() {
             <div className="flex flex-wrap items-center justify-center lg:justify-start gap-3 pt-1">
               <a
                 href="#projects"
-                className="inline-flex items-center gap-2 px-6 py-3 rounded-xl font-semibold text-sm text-white bg-cyan-600 hover:bg-cyan-500 light:bg-sky-600 light:hover:bg-sky-500 transition-colors"
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-xl font-semibold text-sm text-white bg-cyan-600 hover:bg-cyan-500 light:bg-sky-700 light:hover:bg-sky-600 transition-colors"
               >
                 <span>View Projects</span>
                 <ArrowRight size={16} />
@@ -145,7 +149,7 @@ export default function Hero() {
 
               {/* 3 Verified Stats */}
               <div className="grid grid-cols-3 gap-2.5 pt-4 border-t border-slate-800 light:border-slate-200 text-center">
-                {personalInfo.stats.map((stat) => (
+                {dynamicStats.map((stat) => (
                   <div
                     key={stat.label}
                     className="p-2.5 rounded-xl bg-slate-950/60 light:bg-slate-50 border border-slate-800/70 light:border-slate-200"

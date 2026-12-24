@@ -307,7 +307,7 @@ export default function Contact() {
               <button
                 type="submit"
                 disabled={loading}
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 py-3 px-6 rounded-xl font-semibold text-white bg-cyan-600 hover:bg-cyan-500 light:bg-sky-600 light:hover:bg-sky-500 transition-colors text-sm disabled:opacity-50 disabled:cursor-not-allowed"
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 py-3 px-6 rounded-xl font-semibold text-white bg-cyan-600 hover:bg-cyan-500 light:bg-sky-700 light:hover:bg-sky-600 transition-colors text-sm disabled:opacity-50 disabled:cursor-not-allowed"
               >
                 {loading ? (
                   <>

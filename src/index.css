@@ -111,3 +111,112 @@ html.light :focus-visible {
   -ms-overflow-style: none;
   scrollbar-width: none;
 }
+
+/* Technology tooltip animation & directional arrow */
+@keyframes tooltipFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes tooltipFadeDown {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.tech-tooltip-top {
+  animation: tooltipFadeUp 150ms ease-out forwards;
+}
+
+.tech-tooltip-bottom {
+  animation: tooltipFadeDown 150ms ease-out forwards;
+}
+
+.tech-tooltip-arrow {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  transform: translateX(-50%) rotate(45deg);
+  background-color: #1E293B;
+}
+
+html.light .tech-tooltip-arrow {
+  background-color: #0F172A;
+}
+
+.tech-tooltip-arrow-top {
+  bottom: -6px;
+  border-right: 1px solid rgba(14, 165, 233, 0.35);
+  border-bottom: 1px solid rgba(14, 165, 233, 0.35);
+}
+
+html.light .tech-tooltip-arrow-top {
+  border-right-color: #0F172A;
+  border-bottom-color: #0F172A;
+}
+
+.tech-tooltip-arrow-bottom {
+  top: -6px;
+  border-left: 1px solid rgba(14, 165, 233, 0.35);
+  border-top: 1px solid rgba(14, 165, 233, 0.35);
+}
+
+html.light .tech-tooltip-arrow-bottom {
+  border-left-color: #0F172A;
+  border-top-color: #0F172A;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tech-tooltip-top,
+  .tech-tooltip-bottom {
+    animation: none;
+  }
+}
+
+/* Clean printable resume when printing ResumeModal */
+@media print {
+  body > #root > div > header,
+  body > #root > div > main,
+  body > #root > div > footer {
+    display: none !important;
+  }
+  .resume-print-root {
+    position: static !important;
+    padding: 0 !important;
+    background: #ffffff !important;
+    backdrop-filter: none !important;
+  }
+  .resume-print-card {
+    max-width: none !important;
+    max-height: none !important;
+    border: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    background: #ffffff !important;
+  }
+  .resume-print-body {
+    overflow: visible !important;
+    padding: 0 !important;
+    background: #ffffff !important;
+    color: #111827 !important;
+  }
+  .resume-print-body * {
+    color: #111827 !important;
+    border-color: #cbd5e1 !important;
+    background: transparent !important;
+  }
+  .resume-print-body a {
+    color: #0369a1 !important;
+  }
+}

@@ -1,6 +1,7 @@
 import React from 'react';
 import { Calendar, MapPin, CheckCircle2, Building2 } from 'lucide-react';
 import { experienceData } from '../data/portfolioData';
+import TechnologyTooltip from './TechnologyTooltip';
 
 export default function Experience() {
   return (
@@ -56,7 +57,7 @@ export default function Experience() {
 
                 {/* Responsibilities */}
                 <ul className="space-y-2.5">
-                  {exp.highlights.slice(0, 5).map((bullet, bIdx) => (
+                  {exp.highlights.map((bullet, bIdx) => (
                     <li
                       key={bIdx}
                       className="flex items-start gap-2.5 text-sm sm:text-[15px] text-slate-300 light:text-slate-700 leading-relaxed"
@@ -73,12 +74,11 @@ export default function Experience() {
                 {/* Tech Badges */}
                 <div className="pt-3 border-t border-slate-800 light:border-slate-200 flex flex-wrap gap-1.5">
                   {exp.tech.map((t) => (
-                    <span
+                    <TechnologyTooltip
                       key={t}
+                      name={t}
                       className="px-2.5 py-1 rounded-lg text-xs font-mono bg-slate-950/75 light:bg-slate-100 text-slate-200 light:text-slate-800 border border-slate-800 light:border-slate-200"
-                    >
-                      {t}
-                    </span>
+                    />
                   ))}
                 </div>
               </article>
